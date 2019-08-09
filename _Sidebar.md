@@ -1,3 +1,3 @@
-- [Home](https://github.com/MARKETProtocol/planning/wiki)
+- [Home](https://github.com/rojosnow/wiki)
 - Checklists
   - [AWS Security Checklist](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist)
