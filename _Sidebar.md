@@ -1,3 +1,3 @@
-- [Home](https://github.com/rojosnow/wiki)
+- [Home](https://github.com/rojosnow/meta/wiki)
 - Checklists
   - [AWS Security Checklist](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist)
