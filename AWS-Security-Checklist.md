@@ -3,16 +3,16 @@
 2. [Human Access](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#2-human-access)
 3. [Programmatic Access](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#3-programmatic-access)
 4. [Security Events](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#4-security-events)
-5. [Emerging Security Threats](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#5-emerging-security-threats)
-6. [Networks](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#6-networks)
-7. [Compute Resources](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#7-compute-resources)
-8. [Data](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#8-data)
-9. [Data At Rest](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#9-data-at-rest)
-10. [Data In Transit](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#10-data-in-transit)
-11. [Incidents](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#11-incidents)
-12. [AWS Auditing](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#12-aws-auditing)
+5. [Emerging Security Threats](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#5-emerging-security-threats)
+6. [Networks](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#6-networks)
+7. [Compute Resources](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#7-compute-resources)
+8. [Data](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#8-data)
+9. [Data At Rest](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#9-data-at-rest)
+10. [Data In Transit](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#10-data-in-transit)
+11. [Incidents](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#11-incidents)
+12. [AWS Auditing](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#12-aws-auditing)
 
-- [Reference](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#reference)
+- [Reference](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#reference)
   - AWS Shared Responsibility Model
 
 ## 1. Credentials and Authentication
@@ -26,7 +26,7 @@ How do you manage credentials and authentication?
 - [ ] **Rotate credentials regularly**: Rotate credentials regularly to help reduce the risk of old credentials being used by unauthorized systems or users.
 - [ ] **Audit credentials periodically**: Audit credentials to ensure the defined controls (for example, MFA) are enforced, rotated regularly, and have appropriate access level.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 2. Human Access
 How do you control human access?
@@ -37,7 +37,7 @@ How do you control human access?
 - [ ] **Automate credential management**: Automate credential management to enforce minimum privileges and disable unused credentials. Automate auditing, reporting, and management of the lifecycle of users.
 - [ ] **Grant access through roles or federation**: Use IAM roles instead of IAM users or static access keys to allow for secure cross-account access and federated users.
  
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 3. Programmatic Access
 How do you control programmatic access?
@@ -48,7 +48,7 @@ How do you control programmatic access?
 - [ ] **Grant access through roles or federation**: Use IAM roles or federation instead of IAM users or static access keys to allow for secure programmatic access.
 - [ ] **Implement dynamic authentication**: Credentials are dynamically acquired and frequently rotated by a service or system.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 4. Security Events
 How do you detect and investigate security events?
@@ -60,7 +60,7 @@ How do you detect and investigate security events?
 - [ ] **Automate alerting on key indicators**: Key indicators, including metrics and events related to security, should be monitored and trigger automated alerts based on thresholds.
 - [ ] **Develop investigation processes**: Develop processes to investigate different types of events, including escalation paths for incident response processes.
  
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 5. Emerging Security Threats
 How do you defend against emerging security threats? 
@@ -72,7 +72,7 @@ How do you defend against emerging security threats?
 - [ ] **Define and prioritize risks using a threat model**: Use a threat model to identify and maintain an up to date register of potential threats. Prioritize your threats and adjust your security posture to respond.
 - [ ] **Implement new security services and features**: Adopt security services and features to implement controls that help protect your workload.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 6. Networks
 How do you protect your networks?
@@ -84,7 +84,7 @@ How do you protect your networks?
 - [ ] **Implement inspection and protection**: Inspect and filter your traffic at the application level; for example, by using a web application firewall, to help protect against threats.
 - [ ] **Control traffic at all layers**: Apply controls for controlling both ingress and egress traffic, including data loss prevention. For Amazon Virtual Private Cloud (VPC) this includes security groups, Network ACLs, and subnets. For AWS Lambda, consider running in your private VPC to control traffic.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 7. Compute Resources
 How do you protect your compute resources?
@@ -96,7 +96,7 @@ How do you protect your compute resources?
 - [ ] **Reduce attack surface**: Reduce the attack surface, including hardening EC2 operating systems and configuring container and serverless resources, to help limit exposure.
 - [ ] **Implement managed services**: Implement services that manage resources, such as Amazon RDS, AWS Lambda, and Amazon ECS, to reduce security maintenance tasks.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 8. Data
 How do you classify your data?
@@ -107,7 +107,7 @@ How do you classify your data?
 - [ ] **Automate identification and classification**: Automate identification and classification of data to reduce the risk of human error.
 - [ ] **Identify the types of data**: Be aware of the types of data in your workload to help you implement controls to meet organizational, legal, and compliance requirements.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 9. Data At Rest
 How do you protect your data at rest? 
@@ -122,7 +122,7 @@ How do you protect your data at rest?
 - [ ] **RDS**: Encrypt Amazon RDS as an added layer of security.
 - [x] **Restrict access to RDS instances**: Decrease the risk of malicious activities such as brute force attacks, SQL injections, or DoS attacks.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 10. Data In Transit
 How do you protect your data in transit?
@@ -133,7 +133,7 @@ How do you protect your data in transit?
 - [ ] **Automate detection of data leak**: Use a tool or detection mechanism to automatically detect attempts to move data outside of defined boundaries; for example, to detect a database system that is copying data to an unknown host.
 - [ ] **Authenticate network communications**: Verify the identity of communications by using protocols, such as Transport Layer Security (TLS) or IPsec, to reduce the risk of data tampering or loss.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 11. Incidents
 How do you respond to an incident?
@@ -147,7 +147,7 @@ How do you respond to an incident?
 - [ ] **Pre-deploy tools**: Ensure that security personnel have the right tools pre-deployed into AWS so that an appropriate response can be made to an incident.
 - [ ] **Run game days**: Practice incident response game days (simulations) regularly, incorporate lessons learned into plans, and continuously improve responses and plans.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## 12. AWS Auditing
 This capability allows organizations to continuously monitor activities in AWS for compliance auditing and post-incident forensic investigations.
@@ -157,10 +157,10 @@ This capability allows organizations to continuously monitor activities in AWS f
 - [ ] **Enable access logging for CloudTrail S3 bucket**: Track access requests and identify potentially unauthorized or unwarranted access attempts.
 - [ ] **Turn on multifactor authentication (MFA)**: To delete CloudTrail S3 buckets, and encrypt all CloudTrail log files in flight and at rest.
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
 
 ## Reference
 [AWS Shared Responsibility Model](https://aws.amazon.com/compliance/shared-responsibility-model/)
 ![Shared Responsibility Model](https://github.com/rojosnow/meta/blob/master/assets/aws-shared-responsibility.jpg)
 
-[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#table-of-contents)
+[^ Top](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#table-of-contents)
