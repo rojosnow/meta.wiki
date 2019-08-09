@@ -1,1 +1,1 @@
-Welcome to the meta wiki!
+This is a collection of artifacts I hope you find useful.
