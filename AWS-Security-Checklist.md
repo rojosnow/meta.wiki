@@ -1,8 +1,8 @@
 #### Table of Contents
-1. [Credentials and Authentication](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#1-credentials-and-authentication)
-2. [Human Access](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#2-human-access)
-3. [Programmatic Access](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#3-programmatic-access)
-4. [Security Events](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#4-security-events)
+1. [Credentials and Authentication](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#1-credentials-and-authentication)
+2. [Human Access](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#2-human-access)
+3. [Programmatic Access](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#3-programmatic-access)
+4. [Security Events](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist#4-security-events)
 5. [Emerging Security Threats](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#5-emerging-security-threats)
 6. [Networks](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#6-networks)
 7. [Compute Resources](https://github.com/rojosnow/meta/wiki/AWS-Security-Checklist-(Full)#7-compute-resources)
