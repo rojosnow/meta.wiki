@@ -1,0 +1,25 @@
+- [Home](https://github.com/MARKETProtocol/planning/wiki)
+- Development
+  - [Release Goals](https://github.com/MARKETProtocol/planning/wiki/Release-Goals)
+  - [Iteration Goals](https://github.com/MARKETProtocol/planning/wiki/Iteration-Goals)
+  - [GitHub Issue Templates](https://github.com/MARKETProtocol/planning/wiki/GitHub-Issue-Templates)
+- Checklists
+  - [Release Checklist](https://github.com/MARKETProtocol/planning/wiki/Release-Checklist)
+  - [AWS Security Checklist](https://github.com/MARKETProtocol/planning/wiki/AWS-Security-Checklist)
+    - [Full](https://github.com/MARKETProtocol/planning/wiki/AWS-Security-Checklist-(Full))
+- Agendas
+  - [Release Planning](https://github.com/MARKETProtocol/planning/wiki/Release-Planning-Agenda)
+  - [Iteration Planning](https://github.com/MARKETProtocol/planning/wiki/Iteration-Planning-Agenda)
+  - [Engineering Meeting](https://github.com/MARKETProtocol/planning/wiki/Engineering-Meeting-Agenda)
+- Diagrams
+  - [Token Overview & Flows](https://github.com/MARKETProtocol/planning/wiki/Token-Overview-&-Flows)
+  - [MPX Admin Authorization Flow](https://github.com/MARKETProtocol/planning/wiki/MPX-Admin-Authorization-Flow)
+- HOWTOS
+  - [Setup AWS Access](https://github.com/MARKETProtocol/planning/wiki/Setup-AWS-Access)
+  - [Getting keys and passwords from AWS Secrets Manager](https://github.com/MARKETProtocol/planning/wiki/Getting-keys-and-passwords-from-Secrets-Manager)
+  - [Setup GitHub labels](https://github.com/MARKETProtocol/planning/wiki/Setup-GitHub-labels)
+  - [Migration from Redis to Postgres](https://github.com/MARKETProtocol/planning/wiki/Migration-from-Redis-to-Postgres)
+- Terms & Glossary
+  - [Long & Short Tokens](https://github.com/MARKETProtocol/planning/wiki/Long-&-Short-Tokens)
+  - [KYC/AML](https://github.com/MARKETProtocol/planning/wiki/KYC-AML)
+  - [Environments & URLs](https://github.com/MARKETProtocol/planning/wiki/Environments-&-URLs)
